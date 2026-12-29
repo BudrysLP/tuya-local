@@ -295,8 +295,8 @@ entities:
         unit: d
 
 
-  # Additional read-only diagnostics for the raw values received over Tuya.
-  # Unlike fan percentages, these retain the device's original 0-9 levels.
+  # Raw values reported by Tuya.
+  # Keep raw levels for comparison with Smart Life.
   - entity: sensor
     name: Supply fan speed level (raw)
     category: diagnostic
@@ -330,7 +330,7 @@ entities:
         type: bitfield
 
 
-  # In ten-speed mode, Smart Life displays the zero-based DP values as levels 1-10.
+  # Smart Life displays DP values 0-9 as fan levels 1-10.
   - entity: number
     name: Nawiew (1-10)
     mode: slider
