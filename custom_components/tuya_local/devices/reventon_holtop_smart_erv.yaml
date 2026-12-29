@@ -294,7 +294,7 @@ entities:
         type: integer
         unit: d
 
-  # In ten-speed mode, Smart Life displays the zero-based DP values as levels 1-10.
+  # Smart Life displays DP values 0-9 as fan levels 1-10.
   - entity: number
     name: Supply fan speed (1-10)
     mode: slider
