@@ -142,10 +142,10 @@
                 }
             },
             "defrost": {
-                "name": "Rozmrażać",
+                "name": "Odszranianie",
                 "state": {
-                    "off": "Naladowana",
-                    "on": "Rozmrażanie"
+                    "off": "Nieaktywne",
+                    "on": "Aktywne"
                 }
             },
             "delayed_fan_operation": {
