@@ -11,61 +11,9 @@ entities:
       - id: 101
         name: switch
         type: boolean
-      - id: 102
-        name: speed
-        type: string
-        mapping:
-          - constraint: speed_mode
-            conditions:
-              - dps_val: true
-                mapping:
-                  - dps_val: "0"
-                    value: 0
-                  - dps_val: "1"
-                    value: 11
-                  - dps_val: "2"
-                    value: 22
-                  - dps_val: "3"
-                    value: 33
-                  - dps_val: "4"
-                    value: 44
-                  - dps_val: "5"
-                    value: 56
-                  - dps_val: "6"
-                    value: 67
-                  - dps_val: "7"
-                    value: 78
-                  - dps_val: "8"
-                    value: 89
-                  - dps_val: "9"
-                    value: 100
-              - dps_val: false
-                value_redirect: speed_3step
-                mapping:
-                  - dps_val: "0"
-                    value: 0
-                  - dps_val: "1"
-                    value: 50
-                  - dps_val: "2"
-                    value: 100
-      - id: 104
-        name: speed_3step
-        type: string
-        hidden: true
-        mapping:
-          - dps_val: "0"
-            value: 0
-          - dps_val: "1"
-            value: 50
-          - dps_val: "2"
-            value: 100
-      - id: 125
-        name: speed_mode
-        type: boolean
-        hidden: true
 
   - entity: number
-    name: Supply air target temperature
+    translation_key: supply_air_target_temperature
     class: temperature
     category: config
     dps:
@@ -78,7 +26,7 @@ entities:
           max: 25
 
   - entity: number
-    name: Bypass temperature base
+    translation_key: bypass_temperature_base
     class: temperature
     category: config
     dps:
@@ -91,7 +39,7 @@ entities:
           max: 30
 
   - entity: number
-    name: Bypass temperature delta
+    translation_key: bypass_temperature_delta
     class: temperature_delta
     category: config
     dps:
@@ -104,7 +52,7 @@ entities:
           max: 15
 
   - entity: select
-    name: Filter life
+    translation_key: filter_life
     icon: mdi:air-filter
     category: config
     dps:
@@ -131,6 +79,7 @@ entities:
 
   - entity: sensor
     class: carbon_dioxide
+    hidden: true
     dps:
       - id: 111
         name: sensor
@@ -175,6 +124,7 @@ entities:
 
   - entity: sensor
     class: pm25
+    hidden: true
     dps:
       - id: 114
         name: sensor
@@ -186,7 +136,7 @@ entities:
             value: null
 
   - entity: sensor
-    name: Indoor temperature
+    translation_key: indoor_temperature
     class: temperature
     dps:
       - id: 117
@@ -196,7 +146,7 @@ entities:
         class: measurement
 
   - entity: sensor
-    name: Outdoor temperature
+    translation_key: outdoor_temperature
     class: temperature
     dps:
       - id: 118
@@ -229,7 +179,7 @@ entities:
         type: boolean
 
   - entity: binary_sensor
-    name: Filter clean due
+    translation_key: filter_clean_due
     class: problem
     category: diagnostic
     dps:
@@ -251,23 +201,25 @@ entities:
   # Raw values reported by Tuya.
   # Keep raw levels for comparison with Smart Life.
   - entity: sensor
-    name: Supply fan speed level (raw)
+    translation_key: supply_fan_speed_level_raw
     category: diagnostic
+    hidden: true
     dps:
       - id: 102
         name: sensor
         type: string
 
   - entity: sensor
-    name: Exhaust fan speed level (raw)
+    translation_key: exhaust_fan_speed_level_raw
     category: diagnostic
+    hidden: true
     dps:
       - id: 103
         name: sensor
         type: string
 
   - entity: binary_sensor
-    name: Nine-step fan speed mode
+    translation_key: nine_step_fan_speed_mode
     category: diagnostic
     dps:
       - id: 125
@@ -275,7 +227,7 @@ entities:
         type: boolean
 
   - entity: sensor
-    name: Fault code (raw)
+    translation_key: fault_code_raw
     category: diagnostic
     dps:
       - id: 119
@@ -286,6 +238,7 @@ entities:
   # Smart Life displays DP values 0-9 as fan levels 1-10.
   - entity: number
     name: Nawiew (1-10)
+    icon: mdi:fan-plus
     mode: slider
     dps:
       - id: 102
@@ -321,6 +274,7 @@ entities:
 
   - entity: number
     name: Wywiew (1-10)
+    icon: mdi:fan-minus
     mode: slider
     dps:
       - id: 103
