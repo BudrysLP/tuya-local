@@ -229,6 +229,12 @@
                     "off": "Blocked",
                     "on": "Flowing"
                 }
+            },
+            "filter_clean_due": {
+                "name": "Filter clean due"
+            },
+            "ten_step_fan_speed_mode": {
+                "name": "Ten-step fan speed mode"
             }
         },
         "button": {
@@ -643,6 +649,21 @@
             },
             "snooze_duration": {
                 "name": "Snooze duration"
+            },
+            "supply_air_target_temperature": {
+                "name": "Supply air target temperature"
+            },
+            "bypass_temperature_base": {
+                "name": "Bypass temperature base"
+            },
+            "bypass_temperature_delta": {
+                "name": "Bypass temperature delta"
+            },
+            "erv_supply_level": {
+                "name": "Supply fan speed (1-10)"
+            },
+            "erv_exhaust_level": {
+                "name": "Exhaust fan speed (1-10)"
             }
         },
         "select": {
@@ -1217,6 +1238,15 @@
                     "12_hour": "12 hour",
                     "24_hour": "24 hour"
                 }
+            },
+            "filter_life": {
+                "name": "Filter life",
+                "state": {
+                    "45 days": "45 days",
+                    "60 days": "60 days",
+                    "90 days": "90 days",
+                    "180 days": "180 days"
+                }
             }
         },
         "sensor": {
@@ -1436,6 +1466,21 @@
                     "full": "Full",
                     "foreign_object_detected": "Foreign object detected"
                 }
+            },
+            "indoor_temperature": {
+                "name": "Indoor temperature"
+            },
+            "outdoor_temperature": {
+                "name": "Outdoor temperature"
+            },
+            "supply_fan_speed_level_raw": {
+                "name": "Supply fan speed level (raw)"
+            },
+            "exhaust_fan_speed_level_raw": {
+                "name": "Exhaust fan speed level (raw)"
+            },
+            "fault_code_raw": {
+                "name": "Fault code (raw)"
             }
         },
         "switch": {
