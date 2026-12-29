@@ -193,6 +193,9 @@ entities:
         type: integer
         unit: ppm
         class: measurement
+        mapping:
+          - dps_val: 0
+            value: null
 
   - entity: sensor
     translation_key: air_quality
@@ -222,6 +225,9 @@ entities:
         type: integer
         unit: "%"
         class: measurement
+        mapping:
+          - dps_val: 0
+            value: null
 
   - entity: sensor
     class: pm25
@@ -231,6 +237,9 @@ entities:
         type: integer
         unit: μg/m³
         class: measurement
+        mapping:
+          - dps_val: 0
+            value: null
 
   - entity: sensor
     name: Indoor temperature
