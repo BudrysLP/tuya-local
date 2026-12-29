@@ -121,7 +121,7 @@ entities:
         hidden: true
 
   - entity: number
-    name: Supply air target temperature
+    translation_key: supply_air_target_temperature
     class: temperature
     category: config
     dps:
@@ -134,7 +134,7 @@ entities:
           max: 25
 
   - entity: number
-    name: Bypass temperature base
+    translation_key: bypass_temperature_base
     class: temperature
     category: config
     dps:
@@ -147,7 +147,7 @@ entities:
           max: 30
 
   - entity: number
-    name: Bypass temperature delta
+    translation_key: bypass_temperature_delta
     class: temperature_delta
     category: config
     dps:
@@ -160,7 +160,7 @@ entities:
           max: 15
 
   - entity: select
-    name: Filter life
+    translation_key: filter_life
     icon: mdi:air-filter
     category: config
     dps:
@@ -193,6 +193,9 @@ entities:
         type: integer
         unit: ppm
         class: measurement
+        mapping:
+          - dps_val: 0
+            value: null
 
   - entity: sensor
     translation_key: air_quality
@@ -222,6 +225,9 @@ entities:
         type: integer
         unit: "%"
         class: measurement
+        mapping:
+          - dps_val: 0
+            value: null
 
   - entity: sensor
     class: pm25
@@ -231,9 +237,12 @@ entities:
         type: integer
         unit: μg/m³
         class: measurement
+        mapping:
+          - dps_val: 0
+            value: null
 
   - entity: sensor
-    name: Indoor temperature
+    translation_key: indoor_temperature
     class: temperature
     dps:
       - id: 117
@@ -243,7 +252,7 @@ entities:
         class: measurement
 
   - entity: sensor
-    name: Outdoor temperature
+    translation_key: outdoor_temperature
     class: temperature
     dps:
       - id: 118
@@ -276,7 +285,7 @@ entities:
         type: boolean
 
   - entity: binary_sensor
-    name: Filter clean due
+    translation_key: filter_clean_due
     class: problem
     category: diagnostic
     dps:
@@ -294,9 +303,46 @@ entities:
         type: integer
         unit: d
 
+  # Raw values reported by Tuya.
+  # Keep raw levels for comparison with Smart Life.
+  - entity: sensor
+    translation_key: supply_fan_speed_level_raw
+    category: diagnostic
+    hidden: true
+    dps:
+      - id: 102
+        name: sensor
+        type: string
+
+  - entity: sensor
+    translation_key: exhaust_fan_speed_level_raw
+    category: diagnostic
+    hidden: true
+    dps:
+      - id: 103
+        name: sensor
+        type: string
+
+  - entity: binary_sensor
+    translation_key: ten_step_fan_speed_mode
+    category: diagnostic
+    dps:
+      - id: 125
+        name: sensor
+        type: boolean
+
+  - entity: sensor
+    translation_key: fault_code_raw
+    category: diagnostic
+    dps:
+      - id: 119
+        name: sensor
+        type: bitfield
+
   # Smart Life displays DP values 0-9 as fan levels 1-10.
   - entity: number
-    name: Supply fan speed (1-10)
+    translation_key: erv_supply_level
+    icon: mdi:fan-plus
     mode: slider
     dps:
       - id: 102
@@ -331,7 +377,8 @@ entities:
         type: boolean
 
   - entity: number
-    name: Exhaust fan speed (1-10)
+    translation_key: erv_exhaust_level
+    icon: mdi:fan-minus
     mode: slider
     dps:
       - id: 103
