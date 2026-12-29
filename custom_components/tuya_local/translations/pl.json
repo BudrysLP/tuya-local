@@ -229,6 +229,12 @@
                     "off": "Zablokowany przepływ",
                     "on": "Przepływ"
                 }
+            },
+            "filter_clean_due": {
+                "name": "Wymagane czyszczenie filtra"
+            },
+            "ten_step_fan_speed_mode": {
+                "name": "Tryb 10-biegowy"
             }
         },
         "button": {
@@ -643,6 +649,21 @@
             },
             "snooze_duration": {
                 "name": "Czas drzemki"
+            },
+            "supply_air_target_temperature": {
+                "name": "Zadana temp. nawiewu"
+            },
+            "bypass_temperature_base": {
+                "name": "Próg bypassu"
+            },
+            "bypass_temperature_delta": {
+                "name": "Zakres bypassu"
+            },
+            "erv_supply_level": {
+                "name": "Nawiew (1-10)"
+            },
+            "erv_exhaust_level": {
+                "name": "Wywiew (1-10)"
             }
         },
         "select": {
@@ -1217,6 +1238,15 @@
                     "12_hour": "12-godzinny",
                     "24_hour": "24-godzinny"
                 }
+            },
+            "filter_life": {
+                "name": "Okres wymiany filtra",
+                "state": {
+                    "45 days": "45 dni",
+                    "60 days": "60 dni",
+                    "90 days": "90 dni",
+                    "180 days": "180 dni"
+                }
             }
         },
         "sensor": {
@@ -1436,6 +1466,21 @@
                     "full": "Pełny",
                     "foreign_object_detected": "Wykryto obcy przedmiot"
                 }
+            },
+            "indoor_temperature": {
+                "name": "Temperatura wywiewu (RA)"
+            },
+            "outdoor_temperature": {
+                "name": "Temperatura czerpni (OA)"
+            },
+            "supply_fan_speed_level_raw": {
+                "name": "Nawiew – wartość surowa"
+            },
+            "exhaust_fan_speed_level_raw": {
+                "name": "Wywiew – wartość surowa"
+            },
+            "fault_code_raw": {
+                "name": "Kod błędu"
             }
         },
         "switch": {
