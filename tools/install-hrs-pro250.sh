@@ -6,7 +6,7 @@ base=custom_components/tuya_local
 profile=$base/devices/reventon_holtop_smart_erv.yaml
 lang=$base/translations/pl.json
 backup=/config/backup-hrs-pro250
-url=https://raw.githubusercontent.com/BudrysLP/tuya-local/a54a1e24e58e74193aa094a36b54375f5dbf78d4/custom_components/tuya_local
+url=https://raw.githubusercontent.com/BudrysLP/tuya-local/6499aa3118195e970ba79d3bd52edbc4dab4fd69/custom_components/tuya_local
 check() {
     echo "$1  $2" | sha256sum -c -
 }
@@ -21,7 +21,7 @@ stage=$(mktemp -d /config/.hrs-test.XXXXXX)
 trap 'rm -rf "$stage"' EXIT
 curl -fsSL "$url/devices/reventon_holtop_smart_erv.yaml" -o "$stage/profile"
 curl -fsSL "$url/translations/pl.json" -o "$stage/pl"
-check 28432b88bab6ddaac7830d3d8ce1df7c74532b69a0b84726588221f58d202b82 "$stage/profile"
+check 575c153456e59a9d75bd9b71380f550e5d3baedc8641498dd3e0774e5ec24e28 "$stage/profile"
 check e176dfea6ca30c226d98bd09e6cee0294f17169b9f38bad083143dd8dabb4658 "$stage/pl"
 check 412c7941bf868acb87310c4667b1c73bac65b886ee27989afa6f1af10e05a27b "$lang"
 mkdir "$backup"
